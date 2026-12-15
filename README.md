@@ -774,3 +774,7 @@ Nur den überarbeiteten Text ausgeben. Keine Erklärungen, keine Kommentare, kei
 | 2.1 | Prüfroutine entfernt |
 | 2.0 | KI-Erkennungsmuster nach Wikipedia „Signs of AI Writing“ integriert |
 | 1.0 | Initiale Version |
+
+## Lizenz
+
+Privates Forschungs- und Schulungsprojekt. Der Skill steht unter der [MIT-Lizenz](LICENSE).
